@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Prediction History
+prediction_history.csv
+
+# Uploaded Datasets
+uploaded_datasets/*
+
+# Temporary Files
+*.tmp
+.DS_Store
+
+# IDE Settings
+.vscode/
