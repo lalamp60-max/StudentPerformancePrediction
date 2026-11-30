@@ -222,6 +222,48 @@ These results are based on a small sample dataset and should not be interpreted 
 - Cloud database integration.
 - Live deployment.
 
+---
+
+## 📸 Project Screenshots
+
+### 🏠 Home Dashboard
+
+![Home Dashboard](screenshots/home.png)
+
+### 🎯 Student Performance Prediction
+
+![Prediction Form](screenshots/prediction.png)
+
+### 📊 Prediction Result
+
+![Prediction Result](screenshots/result.png)
+
+### 📜 Prediction History
+
+![Prediction History](screenshots/history.png)
+
+### 📈 Analytics Dashboard
+
+![Analytics](screenshots/analytics.png)
+
+### 🤖 Model Performance
+
+![Model Performance](screenshots/model-performance.png)
+
+---
+
+## 🌐 Live Demo
+
+Try the application here:
+
+https://studentperformanceprediction-4vfq26wuvgwsnk8stqxtws.streamlit.app/
+
+## 💻 GitHub Repository
+
+https://github.com/lalamp60-max/StudentPerformancePrediction
+
+---
+
 ## 👩‍💻 Developed By
 
 **Padmini Lalam**
