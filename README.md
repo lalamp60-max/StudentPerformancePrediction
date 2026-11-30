@@ -224,7 +224,6 @@ These results are based on a small sample dataset and should not be interpreted 
 
 ---
 
-
 ## 🌐 Live Demo
 
 Try the application here:
