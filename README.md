@@ -224,33 +224,6 @@ These results are based on a small sample dataset and should not be interpreted 
 
 ---
 
-## 📸 Project Screenshots
-
-### 🏠 Home Dashboard
-
-![Home Dashboard](screenshots/home.png)
-
-### 🎯 Student Performance Prediction
-
-![Prediction Form](screenshots/prediction.png)
-
-### 📊 Prediction Result
-
-![Prediction Result](screenshots/result.png)
-
-### 📜 Prediction History
-
-![Prediction History](screenshots/history.png)
-
-### 📈 Analytics Dashboard
-
-![Analytics](screenshots/analytics.png)
-
-### 🤖 Model Performance
-
-![Model Performance](screenshots/model-performance.png)
-
----
 
 ## 🌐 Live Demo
 
