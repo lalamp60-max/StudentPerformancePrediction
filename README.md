@@ -199,7 +199,7 @@ These results are based on a small sample dataset and should not be interpreted 
 
 ## 👩‍💻 Developed By
 
-**Padmini**
+**Padmini Lalam**
 
 Information Technology Student
 
