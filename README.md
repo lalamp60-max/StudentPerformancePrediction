@@ -1,5 +1,30 @@
 # 🎓 Student Performance Prediction System
 
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit" />
+  <img src="https://img.shields.io/badge/Status-Live-success" />
+
+</p>
+
+<h2 align="center">
+  Machine Learning Based Student Academic Performance Analysis
+</h2>
+
+<p align="center">
+
+  <a href="https://studentperformanceprediction-4vfq26wuvgwsnk8stqxtws.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Click_Here-brightgreen?style=for-the-badge" />
+  </a>
+
+  <a href="https://github.com/lalamp60-max/StudentPerformancePrediction">
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
+  </a>
+
+</p>
+
 A Machine Learning Based Web Application that predicts students' final academic marks using their study hours, attendance percentage, previous examination scores, and assignment scores.
 
 The application is developed using Python, Machine Learning, Pandas, NumPy, Scikit-learn, Matplotlib, and Streamlit.
